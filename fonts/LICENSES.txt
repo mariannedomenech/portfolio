@@ -1,0 +1,14 @@
+Self-Hosted Typography License Notices
+======================================
+
+1. Raleway
+   Copyright (c) 2010–2020, The Raleway Project Authors
+   Licensed under the SIL Open Font License, Version 1.1 (OFL-1.1)
+   Bundled via @fontsource/raleway
+
+2. Inter
+   Copyright (c) 2016–2024, The Inter Project Authors
+   Licensed under the SIL Open Font License, Version 1.1 (OFL-1.1)
+   Bundled via @fontsource/inter
+
+Full license text: https://scripts.sil.org/OFL
